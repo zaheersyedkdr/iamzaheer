@@ -1,0 +1,6 @@
+{
+  "name": "Zaheer Syed Portfolio",
+  "description": "The beautifully reconstructed personal portfolio and blog of Zaheer Syed (iamzaheer.com), collated and rebuilt from web archive snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
